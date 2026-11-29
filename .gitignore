@@ -1,0 +1,7 @@
+# Never store private operational data in this public repository.
+.env
+.env.*
+private/
+data/
+*.csv
+*.log
